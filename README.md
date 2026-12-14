@@ -1,8 +1,11 @@
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/ghalydongdong/ember-fishing-game/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/ghalydongdong/ember-fishing-game/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+
+Built for the [make.fun bounty](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200).
+
 # Embermere — a day's fishing
 
-![make.fun](https://make.fun/badge/best-fishing-game-20261213-1200.svg)
-![rank](https://make.fun/badge/ghalydongdong/ember-fishing-game/rank.svg)
-![reward](https://make.fun/badge/ghalydongdong/ember-fishing-game/reward.svg)
 
 An original canvas fishing game: aim, charge and cast, hook on the bobber dip, reel against line tension, and sell the day's catch from the log/shop panel.
 
